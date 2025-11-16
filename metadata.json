@@ -1,0 +1,5 @@
+{
+  "name": "Trợ lý Y tế AI",
+  "description": "Một chatbot AI được huấn luyện về tài liệu y tế để cung cấp thông tin chính xác. Hỏi bất cứ điều gì liên quan đến kiến thức đã được cung cấp.",
+  "requestFramePermissions": []
+}
